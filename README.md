@@ -1,5 +1,7 @@
 # AI Interview Coach
 
+**Live Demo**: [https://frontend-sigma-seven-45.vercel.app](https://frontend-sigma-seven-45.vercel.app)
+
 A complete production-ready AI-powered interview preparation platform. It conducts structured technical mock interviews, evaluates candidate answers in real-time, generates performance reports, tracks progression history, and exports downloadable PDF scorecard reports. Built using a local, open-source AI engine running **DeepSeek-R1** via **Ollama**.
 
 ---
